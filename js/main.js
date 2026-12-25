@@ -441,7 +441,7 @@
 
             return {
                 id: note.id ? String(note.id) : makeId(),
-                name: typeof note.name === 'string' && note.name.trim() ? note.name.trim().slice(0, 16) : '路过的鲤鱼',
+                name: typeof note.name === 'string' && note.name.trim() ? note.name.trim().slice(0, 16) : '路过的鲤友',
                 message,
                 color: allowedColors.includes(note.color) ? note.color : 'yellow',
                 createdAt: Number(note.createdAt) || Date.now()
@@ -530,7 +530,7 @@
             const checkedColor = $('input[name="note-color"]:checked', form);
             const note = {
                 id: makeId(),
-                name: (nameInput.value.trim() || '路过的鲤鱼').slice(0, 16),
+                name: (nameInput.value.trim() || '路过的鲤友').slice(0, 16),
                 message: message.slice(0, 80),
                 color: checkedColor && allowedColors.includes(checkedColor.value) ? checkedColor.value : 'yellow',
                 createdAt: Date.now()
